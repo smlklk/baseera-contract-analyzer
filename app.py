@@ -495,7 +495,6 @@ st.markdown(
         </div>
         <div class="bs-badges">
 
-        </div>
     </div>
     """,
     unsafe_allow_html=True,
