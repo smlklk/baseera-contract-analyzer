@@ -494,7 +494,7 @@ st.markdown(
             <div class="bs-brand-sub">تحليل العقود والشروط (عربي / إنجليزي)، ربط البنود بأرقام الأسطر، كشف الفخاخ، وصياغة التفاوض</div>
         </div>
         <div class="bs-badges">
-            <span class="bs-pill">AR / EN ← عربي</span>
+
         </div>
     </div>
     """,
